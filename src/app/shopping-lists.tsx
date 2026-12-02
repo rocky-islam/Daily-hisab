@@ -599,13 +599,13 @@ export default function ShoppingListsScreen() {
                               backgroundColor: isSaved
                                 ? `${colors.income}15`
                                 : isExtra
-                                ? `${colors.danger}15`
-                                : colors.cardSecondary,
+                                  ? `${colors.danger}15`
+                                  : colors.cardSecondary,
                               borderColor: isSaved
                                 ? colors.income
                                 : isExtra
-                                ? colors.danger
-                                : colors.borderSubtle,
+                                  ? colors.danger
+                                  : colors.borderSubtle,
                             },
                           ]}
                         >
@@ -625,8 +625,8 @@ export default function ShoppingListsScreen() {
                                 {isSaved
                                   ? `🎉 ${t('totalMarketSavings')}: ${renderAmount(netMarketSavings)}`
                                   : isExtra
-                                  ? `⚠️ ${t('totalMarketExtraCost')}: ${renderAmount(Math.abs(netMarketSavings))}`
-                                  : (language === 'bn' ? '✅ বাজার ঠিক আনুমানিক মূল্যে হচ্ছে' : '✅ Shopping at expected price')}
+                                    ? `⚠️ ${t('totalMarketExtraCost')}: ${renderAmount(Math.abs(netMarketSavings))}`
+                                    : (language === 'bn' ? '✅ বাজার ঠিক আনুমানিক মূল্যে হচ্ছে' : '✅ Shopping at expected price')}
                               </Text>
                               <Text style={[styles.marketSummarySub, { color: colors.textSecondary }]}>
                                 {language === 'bn'
@@ -733,8 +733,8 @@ export default function ShoppingListsScreen() {
                                           diff > 0
                                             ? `${colors.income}20`
                                             : diff < 0
-                                            ? `${colors.danger}20`
-                                            : `${colors.textMuted}20`,
+                                              ? `${colors.danger}20`
+                                              : `${colors.textMuted}20`,
                                       },
                                     ]}
                                   >
@@ -746,16 +746,16 @@ export default function ShoppingListsScreen() {
                                             diff > 0
                                               ? colors.income
                                               : diff < 0
-                                              ? colors.danger
-                                              : colors.textSecondary,
+                                                ? colors.danger
+                                                : colors.textSecondary,
                                         },
                                       ]}
                                     >
                                       {diff > 0
                                         ? `🔻 ${t('savings')} ${renderAmount(diff)}`
                                         : diff < 0
-                                        ? `🔺 +${renderAmount(Math.abs(diff))}`
-                                        : `⚪ ${t('samePrice')}`}
+                                          ? `🔺 +${renderAmount(Math.abs(diff))}`
+                                          : `⚪ ${t('samePrice')}`}
                                     </Text>
                                   </View>
                                 )}
@@ -790,8 +790,8 @@ export default function ShoppingListsScreen() {
                                 {item.actual_amount > 0
                                   ? renderAmount(item.actual_amount)
                                   : item.estimated_amount > 0
-                                  ? `~${renderAmount(item.estimated_amount)}`
-                                  : '৳ দর'}
+                                    ? `~${renderAmount(item.estimated_amount)}`
+                                    : '৳ দর'}
                               </Text>
                             </TouchableOpacity>
 
@@ -960,8 +960,8 @@ export default function ShoppingListsScreen() {
                     {netDiff > 0
                       ? `${t('totalMarketSavings')}: ${renderAmount(netDiff)}!`
                       : netDiff < 0
-                      ? `${t('totalMarketExtraCost')}: ${renderAmount(Math.abs(netDiff))}`
-                      : (language === 'bn' ? 'আনুমানিক মূল্যে কেনাকাটা সম্পন্ন' : 'Purchased at expected price')}
+                        ? `${t('totalMarketExtraCost')}: ${renderAmount(Math.abs(netDiff))}`
+                        : (language === 'bn' ? 'আনুমানিক মূল্যে কেনাকাটা সম্পন্ন' : 'Purchased at expected price')}
                   </Text>
                 </View>
               );
@@ -1058,14 +1058,14 @@ export default function ShoppingListsScreen() {
                         diffPaisa > 0
                           ? `${colors.income}20`
                           : diffPaisa < 0
-                          ? `${colors.danger}20`
-                          : colors.cardSecondary,
+                            ? `${colors.danger}20`
+                            : colors.cardSecondary,
                       borderColor:
                         diffPaisa > 0
                           ? colors.income
                           : diffPaisa < 0
-                          ? colors.danger
-                          : colors.borderSubtle,
+                            ? colors.danger
+                            : colors.borderSubtle,
                     },
                   ]}
                 >
@@ -1074,16 +1074,16 @@ export default function ShoppingListsScreen() {
                       diffPaisa > 0
                         ? 'arrow-down-circle'
                         : diffPaisa < 0
-                        ? 'arrow-up-circle'
-                        : 'checkmark-circle'
+                          ? 'arrow-up-circle'
+                          : 'checkmark-circle'
                     }
                     size={18}
                     color={
                       diffPaisa > 0
                         ? colors.income
                         : diffPaisa < 0
-                        ? colors.danger
-                        : colors.primary
+                          ? colors.danger
+                          : colors.primary
                     }
                   />
                   <Text
@@ -1094,16 +1094,16 @@ export default function ShoppingListsScreen() {
                           diffPaisa > 0
                             ? colors.income
                             : diffPaisa < 0
-                            ? colors.danger
-                            : colors.text,
+                              ? colors.danger
+                              : colors.text,
                       },
                     ]}
                   >
                     {diffPaisa > 0
                       ? `🎉 ${t('savings')}: ${renderAmount(diffPaisa)}!`
                       : diffPaisa < 0
-                      ? `⚠️ ${t('extraCost')}: ${renderAmount(Math.abs(diffPaisa))}`
-                      : (language === 'bn' ? '✅ ঠিক আনুমানিক দামেই কেনা হলো' : '✅ Purchased at expected price')}
+                        ? `⚠️ ${t('extraCost')}: ${renderAmount(Math.abs(diffPaisa))}`
+                        : (language === 'bn' ? '✅ ঠিক আনুমানিক দামেই কেনা হলো' : '✅ Purchased at expected price')}
                   </Text>
                 </View>
               );
